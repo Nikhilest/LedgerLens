@@ -1,0 +1,9 @@
+HANDOFF.md
+*.zip
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+run*/
