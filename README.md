@@ -1,4 +1,6 @@
-# LedgerLens V1
+# Constraint-Guided Financial Document Extraction
+
+*Repository identifier: LedgerLens · Version 1*
 
 LedgerLens reads seven integer amounts from a synthetic invoice image. It ranks OCR alternatives using two accounting equations and sends the entire invoice to review if the evidence is unresolved. The image reader uses fixed positions for each named template. The project is a local experiment in numeric OCR and constrained search.
 
